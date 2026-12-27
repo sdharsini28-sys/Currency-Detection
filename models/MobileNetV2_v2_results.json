@@ -1,0 +1,9 @@
+{
+  "model": "MobileNetV2_v2",
+  "epochs_completed": 22,
+  "best_validation_accuracy": 0.8665540814399719,
+  "test_accuracy": 0.9427609427609428,
+  "test_precision": 0.9174603174603174,
+  "test_recall": 0.9730639730639731,
+  "test_f1": 0.9444444444444444
+}

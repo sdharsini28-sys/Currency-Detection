@@ -1,0 +1,45 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Keras cache
+.keras/
+
+# Large dataset
+archive/
+
+# Temporary folders
+scratch/
+misclassified_samples/
+labelling/
+
+# Frontend dependencies and build
+frontend/node_modules/
+frontend/dist/
+
+# Logs and temporary files
+*.log
+*.txt
+!requirements.txt
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Exclude other trained models
+models/*
+!models/MobileNetV2.keras
+!models/MobileNetV2_v2.keras
+!models/MobileNetV2_extended.keras
+!models/MobileNetV2_extended_best.keras
+!models/MobileNetV2_v2_results.json
+
+# Generated files
+dataset_samples_comparison.jpg
+powershell.cmd
